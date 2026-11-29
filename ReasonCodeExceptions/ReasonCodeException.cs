@@ -3,9 +3,8 @@ namespace ReasonCodeExceptions
 {
     public class ReasonCodeException : Exception
     {
-        public ReasonCodeException(string reasonCode, string message) : this(reasonCode, message, null) { }
-
-        public ReasonCodeException(string reasonCode, string message, Exception innerException) : base(message, innerException)
+        [SampleExceptionArguments("CODE", "This is a test reason code.", null)]
+        public ReasonCodeException(string reasonCode, string message, Exception? innerException = null) : base(message, innerException)
         {
             ReasonCode = reasonCode;
         }

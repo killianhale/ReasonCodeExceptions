@@ -6,4 +6,6 @@ obj
 bin
 dist
 
+*.DotSettings.user
+
 apikey
